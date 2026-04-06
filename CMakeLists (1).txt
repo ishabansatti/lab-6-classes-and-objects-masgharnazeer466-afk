@@ -1,0 +1,4 @@
+cmake_minimum_required(VERSION 4.2.3)
+project(Lab 6)
+
+add_executable(Lab 6)
